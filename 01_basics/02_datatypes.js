@@ -7,32 +7,29 @@
 //example- string , number , bigint , boolean , null , unifiend , symbol
 
 
-// 2. nonprimitive data-These store collections or complex data
+// 2. nonprimitive data-it store collections of  complex data
 
 // 1. mutable data (data can be add )
-
-// 2. object -
+// 2. object -data can be store in object form .
 // example- let person={
 // name : siddhant
 // class: bca
 //}
 
-// array - a orderd list of the value
+// array - it can store elements same data type .
 // example - let colour - ["red", "blue" ]
 // colour.push("green")
+// index - it can used to path of element and count of element in array .
 
-// 3. fuction- block of code in{}
 
-
+// 3. fuction- block of code in write {}.
 // function krish(){
 //console.log("hello krish")
 //}
 
 
-
-"use strict"; //treate all js node new version
-
-//alert(3+3) // we are using nodejs , not brower
+"use strict"; // use strict - it used to check comman programing mistake and it can change to them in error .
+//alert(3+3) alert - those keyword is used to alert error formmation for browser,
 
 console.log("siddhant");
 console.log(3 + 3);
@@ -51,6 +48,7 @@ let islogged = false;
 // then full code name = premitive data type
 
 //object
+// typeof - is used identify the variable type . 
 console.log(typeof null);
 console.log(typeof undefined);
 
@@ -58,7 +56,10 @@ console.log(typeof undefined);
 //""=>false
 
 
-// stack (primitive data ), heap(non - primitive data )
+// stack-it is data structure used for principal LIFO .
+// call stack - it can be used to the execution of function form them .
+//  (primitive data )
+// heap(non - primitive data )- 
 let myyotubename = "siddhant@!23"
 let myname = myyotubename;
 myyotubename="krish@122"
@@ -67,13 +68,13 @@ console.log(myname) // siddhant@!23
 console.log(myyotubename) // krish@122
 
 let user = {
-  Emai: "userone",
+  Email: "userone",
   upi: "1234567890xxxxx"
 }
 
 let anotheruser = user;
-user.Emai = "krish@12345678"
-console.log(user.Emai)// krish@12345678
+user.Email = "krish@12345678"
+console.log(user.Email)// krish@12345678
 console.log(anotheruser)// krish@12345678
 
 

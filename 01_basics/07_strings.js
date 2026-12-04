@@ -1,13 +1,13 @@
-// string - string is the sequence of the character used to represent the text
+// string - string is the sequence of the character used to represent the text ''
 
 let name = "siddhant ";
 let surname = "bhatnagar";
 console.log(name + surname);
 
-//consolelog('hello my name is ${name} and my repo count is ${surname}');
+//console.log('hello my name is ${name} and my repo count is ${surname}');
 // ``-string interpolation
 
-// to find the string -for indexing [0],[1],[2]
+// to find the string - indexing [0],[1],[2]
 // new - use to create the empty object
 
 const gamename = new String("siddhant");
@@ -15,9 +15,9 @@ const gamename = new String("siddhant");
 console.log(gamename[0]);
 console.log(gamename.__proto__);
 
-// __proto__- is  function which are help to manuption for  length , upper case ,lower.case
+// __proto__- is used to access or change in the object prototype to them
 
-// length - define length
+// length - is used count the character in string 
 console.log(gamename.length);
 
 //toUpper case -all captial letter
@@ -38,7 +38,7 @@ let br = "siddhant";
 // replace - those letter which are replace
 console.log(br.replace("siddhant", "bro"));
 
-//include is verify the letter in string
+//include- it can be used to check those things can be exist in the function .
 
 // substring -include to starting to exclusive to end (n-1)
 
@@ -58,7 +58,7 @@ console.log(add.includes("siddhant"))
 
 // split
 const url="http/djdj/djkedk/edjejk"
-console.log(url.split('-'))
+console.log(url.split('/'))
 
 
 

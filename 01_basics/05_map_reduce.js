@@ -8,14 +8,16 @@ const add_10 = mynums
   .map((num) => num + 1)
   .filter((num) => num > 40);
 console.log(add_10);
+//   [41, 51, 61,  81,851, 71, 91, 831]
+
+
 
 const mynum = [1, 2, 3, 45, 4, 5, 6];
 
 const redu = mynum.reduce((acc, curvalue) => {
   return acc + curvalue;
 }, 0);
-
-console.log(redu);
+console.log(redu); // 66 
 
 // ex
 

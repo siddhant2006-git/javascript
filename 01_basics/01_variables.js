@@ -1,24 +1,9 @@
-const accountId=14435;
+const accountId = 14435;
+ 
 
-/**
- * Email address associated with the user account
- * @type {string}
- * @constant
- * @description This variable stores the primary email address used for account identification and communication purposes
- * 
- * File: 01_variables.js
- * Purpose: Demonstrates basic variable declaration and assignment in JavaScript
- * 
- * This file covers fundamental concepts:
- - Variable declaration using the 'let' keyword (block-scoped, reassignable)
- * - String data type for storing email addresses
- * - Naming conventions for variables (camelCase)
- * - Best practices for storing sensitive user information
- * 
- * Note: Email addresses should ideally be handled securely and validated
- * before storage in production environments
- */
-
+// var - it is used for reassignned value .[it works only function-scoped and not use block of code ]
+// let -it is used for the block of scope-code
+// const - it is used for the block of code [donot reassigned value  ]
 
 let accountemail="siddhantbhatnagar11@gmail.com";
 var accountpassword="2233";
@@ -33,7 +18,12 @@ accountemail="siddhant@123";
 accountpassword="6678877";
 accountcity = "sambhal";
 
+
+// table - it is used to the data can arrange in tabular form 
 console.table([{ accountId, accountpassword, accountemail, accountstate }]);
 
+// o/p - accoundi- 1
+// accountemail: "shjcnhnv b@dcd"
 
-// var cannot be use because of issue block scope and function scope 
+
+// var cannot redeclare the variable be use because of issue block scope and function scope .

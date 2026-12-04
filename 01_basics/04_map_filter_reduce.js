@@ -1,9 +1,10 @@
-// map - is used to tranform the each element of array convert into new array (someelse )
+// map - is javascript method which are used to create new for performing operations .
 
 const num = [1, 2, 3, 4, 5];
 const result = num.map((num) => num * 2);
 console.log(result);
-// o/p - 2, 4,, 6, 8, 10 
+// o/p - 2, 4,, 6, 8, 10
+
 
 // map - it is transfer the each element of array convert into html file
 const arra = ["building todo", "edittransform"];
@@ -35,7 +36,7 @@ console.log(allelements);
 
 
 
-// foreach - value cannot be return
+// foreach - it can execute each value of array .
 
 const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
@@ -51,7 +52,7 @@ const books = [
   {names:"kartik",class:"XI", rollno:10},
 {names:"sarthak",class:"XI", rollno:11}
 ]
-// filter - it can show the data 
+// filter - it can use to check the data .
 // map - it can show the value in boolian login  true , false 
 
 const access = books.filter((item) => item.class === "XI")

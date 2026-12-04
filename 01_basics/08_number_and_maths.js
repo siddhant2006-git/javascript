@@ -6,13 +6,15 @@
 
 //Math.pow(x, y) → Exponent (e.g., Math.pow(2, 3) → 8)
 
-//Math.sign(x) → Returns -1, 0, or 1 depending on sign
+//Math.sign(x) → Returns -1, 0, or 1 depending on sign.
 
 // Rounding Functions
 
 const score = 399;
 console.log(score);
 
+// Number - it can return only number
+// new - it can make the new array .
 const balance = new Number(100);
 console.log(balance);
 
@@ -32,8 +34,8 @@ console.log(Math.abs(-3));
 
 // round- which are use roundoff value
 console.log(Math.round(9.3));
-//console.log(Math.round(9.9))
-//console.log(Math.round(9.5))
+// console.log(Math.round(9.9))-10
+// console.log(Math.round(9.5)) - 10
 
 //ceil= use round off upper value
 console.log(Math.ceil(3.3));

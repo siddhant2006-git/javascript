@@ -1,4 +1,5 @@
-// stack(primitive), heap(non - primitive)
+// stack(primitive),
+//  heap(non - primitive)
 
 // there are two types of memory
 
@@ -7,10 +8,9 @@
 //.fixed size
 //. cannot be resized
 // .faster access
-//.stored in stackn or data segment
+//.stored in stack or data segments.
 
-// stack - stack is linear structure data which follow the lifo(last in first out )
-
+// stack - stack is linear structure data which follow principal the lifo(last in first out )
 
 // dynamic memory - memory is allocated at runtime
 
@@ -29,7 +29,6 @@ chai.pop();
 console.log(chai);
 
 // pop- can delete the element in last of the array 
-
 
 let mychannel = "siddhant ";
 let another = mychannel;
