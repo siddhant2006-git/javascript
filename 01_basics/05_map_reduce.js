@@ -11,7 +11,7 @@ console.log(add_10);
 //   [41, 51, 61,  81,851, 71, 91, 831]
 
 
-
+// reduce - keyword is combine multiple value convert into single value.
 const mynum = [1, 2, 3, 45, 4, 5, 6];
 
 const redu = mynum.reduce((acc, curvalue) => {

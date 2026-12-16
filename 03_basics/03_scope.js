@@ -42,7 +42,7 @@ function add(num) {
 add(5); // hosting
 
 const addtwo = function (num) {
-  // expertion -o, you can use variables and functions before declaring them.
+  // expersation -o, you can use variables and functions before declaring them.
   return num + 2;
 };
 

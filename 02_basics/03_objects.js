@@ -22,6 +22,7 @@ console.log(typeof js_user.mysym);
 
 js_user.email = "siddhangtbhatanagar@!23232";
 
+// freeze - it used to freeze the value of the object 
 //Object.freeze(js_user)
 
 console.log(js_user.email);

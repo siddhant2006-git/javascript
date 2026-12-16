@@ -1,5 +1,5 @@
 function price(val1, val2, ...num1) {
-  // ...=rest operator-to collect the multiple value store in single arrayor object 
+  // ...=rest operator-to collect the multiple value store in single array or object 
   return num1;
 }
 

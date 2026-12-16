@@ -1,16 +1,16 @@
-// array
+// array - it is collection of same data types element .
 
 const myarra = [0, 1, 2, 3, 4, 5, 6, 7, "true"];
-console.log(myarra[0]);
+console.log(myarra[0]); // 0
 
-// method of array
+// method of array-
 
 // push - add the element
 myarra.push(6);
-console.log(myarra);
+console.log(myarra); // [1,2,3,4,5,6,7,true,6]
 
-// pop-delete the element
-myarra.pop(7);
+// pop-delete the element .
+myarra.pop(7); //[1,2,3,4,5,6,7,true]
 
 // unshift- add the element in starting face 
 myarra.unshift(9);
@@ -30,9 +30,9 @@ const newarra = myarra.join();
 //console.log(myarra);
 //console.log(newarra);
 
-// slice - return the section of array
+// slice - return the particular section of array .
 
-// waht is difference slice and splice -
+// what is difference slice and splice -
 // slice - whiich are not print the last value
 // splice- which are print the last value
 
